@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Florya Pen</title>
+<meta name="claude:search" content="Florya Pen PVC, alüminyum doğrama, sineklik ve cam balkon firmasının tanıtım sitesi. Ziyaretçi ürünleri görür, en ve boy girip tahmini fiyat hesaplar ve teklif isteğini WhatsApp mesajı olarak hazırlar. Lacivert-beyaz, çizimli vitrinli tek sayfalık esnaf sitesi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1620);--ink:light-dark(#0f1d2b,#e8eef4);--soft:light-dark(#eef4f9,#13222f);--line:light-dark(#d6e0ea,#24384a);--navy:#0f3b63;--sky:#2b86c5;--acc:#ff6b1a;--wa:#1faa59;--mut:light-dark(#4d6072,#9fb2c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(36px,5.5vw,56px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.note{background:var(--acc);color:#fff;text-align:center;font-size:14px;padding:6px 16px}
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+header .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:800 26px "Barlow Condensed",sans-serif;text-decoration:none;display:flex;gap:8px;align-items:center}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+nav a{text-decoration:none;opacity:.9;padding:8px 0}nav a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;border:0;font:600 17px Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wa{background:var(--wa);color:#fff}.or{background:var(--acc);color:#fff}.gh{background:transparent;color:inherit;border:2px solid currentColor}
+.hero{position:relative;background:#0a2a47;color:#fff}
+.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
+.sl::-webkit-scrollbar{display:none}
+.sd{flex:0 0 100%;scroll-snap-align:start;position:relative;height:clamp(440px,64vh,640px);display:flex;align-items:flex-end}
+.sd img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sd::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0a2a47f0 0%,#0a2a47a8 42%,#0a2a4700 78%)}
+@media(max-width:820px){.sd::after{background:linear-gradient(0deg,#0a2a47f5 0%,#0a2a47b0 50%,#0a2a4710 100%)}}
+.cap{position:relative;z-index:1;width:100%;max-width:1240px;margin:0 auto;padding:0 max(5vw,16px) 76px}
+.cap .t{font:800 clamp(34px,5vw,56px)/1.05 "Barlow Condensed",sans-serif;margin:0 0 12px;max-width:13em}
+.cap p{font-size:19px;max-width:30em;margin:0 0 20px;opacity:.95}
+.cap .acts{display:flex;gap:12px;flex-wrap:wrap}
+.cap .k{display:inline-block;background:var(--acc);color:#fff;font-weight:600;font-size:14px;border-radius:20px;padding:3px 12px;margin-bottom:12px}
+.dots{position:absolute;bottom:14px;left:0;right:0;display:flex;justify-content:center;gap:2px;z-index:2;flex-wrap:wrap}
+.dots button{width:30px;height:30px;border:0;background:none;padding:0;cursor:pointer}
+.dots button::before{content:"";display:block;width:10px;height:10px;margin:auto;border-radius:50%;border:2px solid #fff}
+.dots button[aria-current=true]::before{background:var(--acc);border-color:var(--acc);width:22px;border-radius:6px}
+.arr{position:absolute;top:50%;z-index:2;width:48px;height:48px;border-radius:50%;border:0;background:#0006;color:#fff;font-size:26px;cursor:pointer;transform:translateY(-50%)}
+.arr.p{left:12px}.arr.n{right:12px}
+@media(max-width:600px){.arr{display:none}}
+.ticks{background:var(--navy);color:#fff;font-weight:600}
+.ticks ul{list-style:none;margin:0 auto;max-width:1240px;padding:14px max(5vw,16px);display:flex;gap:8px 26px;flex-wrap:wrap}
+.ticks li::before{content:"✓ ";color:var(--acc)}
+@media(prefers-reduced-motion:reduce){.sl{scroll-behavior:auto}}
+@media(max-width:820px){.hero .in{grid-template-columns:1fr}nav{display:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.card{background:var(--soft);border-radius:14px;padding:12px 12px 18px;display:flex;flex-direction:column;gap:8px}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
+.card p{margin:0;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tags span{font-size:14px;background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:3px 10px}
+.calc{background:var(--navy);color:#fff}
+.calc .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:820px){.calc .in{grid-template-columns:1fr}}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+label.f{grid-column:1/-1}
+input,select{font:16px Barlow,sans-serif;min-height:48px;padding:0 12px;border-radius:10px;border:1px solid #ffffff55;background:#ffffff14;color:#fff}
+select option{color:#0f1d2b}
+.res{background:#fff;color:#0f1d2b;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.big{font:800 clamp(38px,6vw,56px) "Barlow Condensed",sans-serif;color:var(--navy)}
+.res small{color:#4d6072;font-size:14px}
+.msg{background:#e7f7ee;border-radius:10px;padding:12px;font-size:15px;white-space:pre-wrap}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;counter-reset:s}
+.steps div{border-top:4px solid var(--sky);padding-top:12px}
+.steps b{display:block;font:800 22px "Barlow Condensed",sans-serif}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px}
+.gal figure{margin:0;background:var(--bg);border-radius:14px;overflow:hidden}
+.gal img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.gal figcaption{padding:10px 14px;font-weight:600}
+.brands{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.brands span{background:var(--soft);border-radius:12px;padding:22px 16px;text-align:center;font:800 28px "Barlow Condensed",sans-serif;color:var(--sky)}
+.map{border:0;width:100%;height:280px;border-radius:12px;background:#ffffff14;display:block}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{font-weight:600;font-size:18px;cursor:pointer;min-height:32px}
+details p{margin:8px 0 0;color:var(--mut)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+footer{background:#0a2a47;color:#cfe0ef;font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
+.fab{position:fixed;right:16px;bottom:16px;z-index:9;display:flex;gap:10px}
+.fab a{box-shadow:0 6px 18px #0004}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="logo" href="#ust"><svg width="30" height="30" viewBox="0 0 30 30"><rect x="2" y="2" width="26" height="26" rx="3" fill="none" stroke="#fff" stroke-width="3"/><path d="M15 2v26M2 15h26" stroke="#ff6b1a" stroke-width="3"/></svg>Florya Pen</a>
+  <nav><a href="#urunler">Ürünler</a><a href="#fiyat">Fiyat hesapla</a><a href="#isler">İşlerimiz</a><a href="#sss">Sorular</a><a href="#iletisim">İletişim</a></nav>
+</div></header>
+
+<section class="hero" id="ust" aria-roledescription="carousel" aria-label="Kampanyalar">
+  <div class="sl" id="sl"></div>
+  <button class="arr p" id="sp" aria-label="Önceki reklam">‹</button><button class="arr n" id="sn" aria-label="Sonraki reklam">›</button>
+  <div class="dots" id="dots"></div>
+</section>
+<div class="ticks"><ul><li>Ücretsiz keşif</li><li>Kendi atölyemizde üretim</li><li>Montaj dahil</li><li>Ölçüye özel</li></ul></div>
+
+<section class="band" id="urunler"><div class="in">
+  <h2>Ne yapıyoruz</h2>
+  <div class="grid" id="prods"></div>
+</div></section>
+
+<section class="band calc" id="fiyat"><div class="in">
+  <div>
+    <h2>Ölçünüzü yazın, teklifiniz WhatsApp'tan gelsin</h2>
+    <p style="opacity:.9">Ölçüyü santim olarak yazın, markayı seçin. Ustamız fiyatı hesaplayıp size döner; kesin fiyat keşiften sonra verilir.</p>
+    <form id="f">
+      <label class="f">Ürün<select id="urun"></select></label>
+      <label>En (cm)<input id="en" type="number" inputmode="numeric" min="30" value="180"></label>
+      <label>Boy (cm)<input id="boy" type="number" inputmode="numeric" min="30" value="140"></label>
+      <label>Adet<input id="adet" type="number" inputmode="numeric" min="1" value="2"></label>
+      <label>Profil markası<select id="marka"><option>Fark etmez</option><option>Maestro</option><option>Erplast</option><option>Euroline</option><option>Erpen</option></select></label>
+      <label>Renk<select id="renk"><option>Beyaz</option><option>Antrasit</option><option>Altın meşe</option><option>Ceviz</option></select></label>
+      <label>Mahalle / ilçe<input id="ilce" type="text" value="" placeholder="Örn. Dulkadiroğlu"></label>
+    </form>
+  </div>
+  <div class="res" aria-live="polite">
+    <span id="fl">Toplam ölçü</span>
+    <div class="big" id="fiy"></div>
+    <small id="det"></small>
+    <span style="font-weight:600;margin-top:6px">Ustaya gidecek mesaj</span>
+    <div class="msg" id="msg"></div>
+    <a class="btn wa" id="send" href="#" target="_blank" rel="noopener">WhatsApp ile teklif iste</a>
+    <small>Mesaj, WhatsApp açıldığında hazır gelir; siz yalnızca gönderin.</small>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Nasıl çalışıyoruz</h2>
+  <div class="steps">
+    <div><b>Mesaj veya arama</b>Ölçünüzü ya da bir fotoğraf gönderin.</div>
+    <div><b>Ücretsiz keşif</b>Ustamız gelir, yerinde ölçü alır, kesin fiyat verir.</div>
+    <div><b>Atölyede üretim</b>Profil kesimi ve montaja hazırlık kendi atölyemizde.</div>
+    <div><b>Temiz montaj</b>Montajdan sonra alanı temiz teslim ederiz.</div>
+  </div>
+</div></section>
+
+<section class="band" id="isler" style="background:var(--soft)"><div class="in">
+  <h2>Uygulama örnekleri</h2>
+  <div class="gal" id="gal"></div>
+  <p style="color:var(--mut);font-size:14px">Temsilî görsellerdir; kendi iş fotoğraflarımız yakında eklenecek.</p>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div id="markalar">
+    <h2>Kullandığımız PVC profil markaları</h2>
+    <p>Bütçenize ve ihtiyacınıza göre markayı birlikte seçiyoruz.</p>
+    <div class="brands"><span>Maestro</span><span>Erplast</span><span>Euroline</span><span>Erpen</span></div>
+  </div>
+  <div id="sss">
+    <h2>Sık sorulanlar</h2>
+    <div id="faq"></div>
+  </div>
+</div></section>
+
+<section class="band" id="iletisim" style="background:var(--navy);color:#fff"><div class="in two">
+  <div>
+    <h2>Keşif için bize ulaşın</h2>
+    <p style="font-size:20px">Telefon ve WhatsApp: <b>0534 583 86 47</b></p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn wa" href="https://wa.me/905345838647" target="_blank" rel="noopener">WhatsApp</a><a class="btn gh" href="tel:+905345838647">Ara: 0534 583 86 47</a><a class="btn gh" href="https://maps.google.com/?q=37.538841,36.799816" target="_blank" rel="noopener">Yol tarifi al</a></div>
+  </div>
+  <div style="background:#ffffff14;border-radius:14px;padding:20px">
+    <h3>Konumumuz</h3>
+    <iframe class="map" title="Florya Pen konumu" loading="lazy" src="https://maps.google.com/maps?q=37.538841,36.799816&amp;z=16&amp;output=embed"></iframe>
+    <p style="margin:10px 0 0"><a href="https://maps.google.com/?q=37.538841,36.799816" target="_blank" rel="noopener">Haritada aç: Google Haritalar</a></p>
+  </div>
+</div></section>
+
+<footer class="band"><div class="in">
+  <div><b>Florya Pen</b><br>PVC · Alüminyum · Sineklik · Cam balkon</div>
+  <div>KVKK aydınlatma metni · Çerez politikası</div>
+  <div>© 2026 Florya Pen · 0534 583 86 47</div>
+</div></footer>
+
+<div class="fab"><a class="btn wa" href="https://wa.me/905345838647" target="_blank" rel="noopener">WhatsApp</a></div>
+
+<script>
+{
+const P=[
+ {k:"pvc",n:"PVC pencere ve kapı",d:"Maestro, Erplast, Euroline ve Erpen profil; ısı ve ses yalıtımlı, çift veya üçlü cam.",t:["Açılır-devrilir","Sürme","Balkon kapısı","Isıcam"],m:2600},
+ {k:"alu",n:"Alüminyum doğrama",d:"Dükkân vitrini, giriş kapısı, ofis bölmesi; ısı yalıtımlı seçenek.",t:["Vitrin","Giriş kapısı","Isı yalıtımlı","Bölme"],m:3400},
+ {k:"sin",n:"Sineklik",d:"Pencereye ve kapıya özel ölçü, toz ve böceğe karşı.",t:["Menteşeli","Pileli","Sürgülü","Stor (rulo)"],m:900},
+ {k:"cam",n:"Cam balkon",d:"Katlanır veya sürme; ısıcamlı model ile kışın da kullanılır.",t:["Katlanır","Sürme","Isıcamlı","Eşiksiz"],m:4200}
+];
+const $=i=>document.getElementById(i);
+const im={pvc:["pvc","Beyaz PVC açılır-devrilir pencere"],alu:["alu","Antrasit alüminyum dükkân cephesi"],sin:["sineklik","Balkon kapısında pileli sineklik"],cam:["cambalkon","Deniz manzaralı balkonda katlanır cam balkon"]};
+$("prods").innerHTML=P.map(p=>`<div class="card"><img src="img/${im[p.k][0]}.jpg" alt="${im[p.k][1]}" loading="lazy" width="900" height="675"><h3>${p.n}</h3><p>${p.d}</p><div class="tags">${p.t.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+const opts=[["PVC pencere","pvc"],["PVC balkon kapısı","pvc"],["Alüminyum doğrama","alu"],["Menteşeli sineklik","sin"],["Pileli sineklik","sin"],["Sürgülü sineklik","sin"],["Katlanır cam balkon","cam"],["Isıcamlı cam balkon","cam"],["Alüminyum panjur","alu"],["Teras kapatma / kış bahçesi","cam"]];
+$("urun").innerHTML=opts.map((o,i)=>`<option value="${i}">${o[0]}</option>`).join("");
+const FIYAT=false; // Florya Pen m² fiyatlarını verince true yapılır ve P[].m güncellenir
+const tl=n=>n.toLocaleString("tr-TR",{maximumFractionDigits:0})+" TL";
+function calc(){
+ const o=opts[+$("urun").value]||opts[0],p=P.find(x=>x.k===o[1]);
+ const en=Math.max(30,+$("en").value||0),boy=Math.max(30,+$("boy").value||0),ad=Math.max(1,+$("adet").value||1);
+ let m2=Math.max(.5,en*boy/10000);let birim=p.m*(o[0].includes("Isıcamlı")?1.35:1)*($("renk").value==="Beyaz"?1:1.15);
+ const t=m2*birim*ad,mk=$("marka").value;
+ if(FIYAT){$("fl").textContent="Tahmini fiyat aralığı";$("fiy").textContent=tl(Math.round(t*.9/100)*100)+" – "+tl(Math.round(t*1.1/100)*100);$("det").textContent=`${ad} adet × ${m2.toFixed(2).replace(".",",")} m² · birim fiyat ${tl(birim)}/m²`}
+ else{$("fiy").textContent=(m2*ad).toFixed(2).replace(".",",")+" m²";$("det").textContent=`${ad} adet × ${m2.toFixed(2).replace(".",",")} m² · fiyatı ustamız hesaplayıp WhatsApp'tan iletir`}
+ const m=`Merhaba, siteden yazıyorum.\nÜrün: ${o[0]}\nÖlçü: ${en} x ${boy} cm, ${ad} adet\nProfil markası: ${mk}\nRenk: ${$("renk").value}\n${$("ilce").value.trim()?"Mahalle/ilçe: "+$("ilce").value.trim()+"\n":""}${FIYAT?"Tahmini fiyat: "+$("fiy").textContent+"\n":""}Fiyat teklifi ve keşif randevusu almak istiyorum.`;
+ $("msg").textContent=m;$("send").href="https://wa.me/905345838647?text="+encodeURIComponent(m);
+}
+$("f").addEventListener("input",calc);$("f").addEventListener("submit",e=>e.preventDefault());calc();
+const G=[["Katlanır cam balkon, 5 kanat","hero"],["Isıcamlı cam balkon","b-isicam"],["Teras kapatma, kış bahçesi","b-teras"],["Deniz manzaralı cam balkon","cambalkon"],["PVC pencere montajı","montaj"],["Salon pencereleri yenilendi","b-pvc"],["Açılır-devrilir PVC pencere","pvc"],["Sürme teras kapısı","b-surme"],["Pileli sineklik, balkon kapısı","b-pileli"],["Pileli sineklik, iç görünüm","sineklik"],["Menteşeli sineklik, mutfak","b-mentese"],["Menteşeli sineklik, PVC pencere","mentese"],["Motorlu alüminyum panjur","b-panjur"],["Apartman giriş kapısı","b-giris"],["Kafe vitrini, alüminyum","b-vitrin"],["Fırın vitrini, alüminyum","vitrin"],["Dükkân cephesi, antrasit","alu"],["Kendi atölyemizde üretim","atolye"]];
+$("gal").innerHTML=G.map(g=>`<figure><img src="img/${g[1]}.jpg" alt="${g[0]}" width="900" height="675"><figcaption>${g[0]}</figcaption></figure>`).join("");
+const F=[["Keşif ücretli mi?","Hayır, keşif ve ölçü alma ücretsizdir."],["Hangi marka PVC profil kullanıyorsunuz?","Maestro, Erplast, Euroline ve Erpen profilleriyle çalışıyoruz; bütçenize göre birlikte seçiyoruz."],["Üretim kaç gün sürer?","Ürüne ve yoğunluğa göre değişir; net süreyi keşifte söylüyoruz."],["Cam balkon kışın sıcak tutar mı?","Isıcamlı model ısı kaybını azaltır; standart model rüzgâr ve yağmuru keser."],["Menteşeli mi pileli mi sineklik almalıyım?","Sık açılan balkon kapısı için pileli, pencere için menteşeli genelde daha kullanışlıdır."],["Garanti var mı?","Garanti süresi kullanılan profil markasına ve aksesuara göre belgelenir."]];
+$("faq").innerHTML=F.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join("");
+const SL=[["hero","Katlanır cam balkon","Balkonunuzu dört mevsim kullanın","Çerçevesiz katlanır sistem; kanatlar tek tek açılır, yana toplanır.",6],
+["b-isicam","Kış kampanyası","Isıcamlı cam balkonla kışın da sıcak","Çift cam ve yalıtımlı profille balkon, evin bir odası olur.",7],
+["b-pvc","PVC pencere","Pencereleri değiştirin, ısınma faturası düşsün","Maestro, Erplast, Euroline ve Erpen profil; ısıcamla ses ve soğuk içeri girmez.",0],
+["b-pileli","Pileli sineklik","Kapıyı açın, sinek girmesin","Balkon kapısına özel ölçü; akordeon gibi toplanır, yer kaplamaz.",4],
+["b-mentese","Menteşeli sineklik","Pencere gibi açılır, kolay temizlenir","Mutfak ve yatak odası pencerelerine sağlam çerçeveli sineklik.",3],
+["b-surme","Sürme kapı","Geniş sürme kapıyla bahçe eve girsin","Kaldır-sür sistem; büyük cam, ince profil, kolay kullanım.",1],
+["b-vitrin","Alüminyum vitrin","Dükkânınız uzaktan dikkat çeksin","Kafe, fırın ve mağazalara ısı yalıtımlı alüminyum cephe.",2],
+["b-giris","Apartman kapısı","Sağlam ve şık apartman giriş kapısı","Alüminyum gövde, camlı panel, diyafon ve kilit yeri hazır.",2],
+["b-panjur","Panjur","Motorlu alüminyum panjur","Tek tuşla iner kalkar; güneşi, gürültüyü ve hırsızı keser.",8],
+["b-teras","Teras kapatma","Terasınızı kış bahçesine çevirin","Alüminyum çerçeve, cam tavan ve sürme yan paneller.",9],
+["b-kesif","Ücretsiz keşif","Ölçüyü biz alalım, fiyatı yerinde söyleyelim","Ustamız yerinde ölçü alır, size en uygun ürünü önerir.",-1]];
+$("sl").innerHTML=SL.map((x,i)=>`<div class="sd" role="group" aria-roledescription="slide" aria-label="${i+1} / ${SL.length}"><img src="img/${x[0]}.jpg" alt="${x[1]}" width="1600" height="900"${i?' loading="lazy"':''}><div class="cap"><span class="k">${x[1]}</span>${i?'<h2 class="t">':'<h1 class="t">'}${x[2]}${i?'</h2>':'</h1>'}<p>${x[3]}</p><div class="acts">${x[4]>=0?`<a class="btn or" href="#fiyat" data-u="${x[4]}">Fiyatını hesapla</a>`:'<a class="btn or" href="#iletisim">Keşif randevusu al</a>'}<a class="btn wa" href="https://wa.me/905345838647" target="_blank" rel="noopener">WhatsApp</a></div></div></div>`).join("");
+$("dots").innerHTML=SL.map((x,i)=>`<button aria-label="${i+1}. reklam: ${x[1]}"></button>`).join("");
+const sl=$("sl"),db=[...$("dots").children];let cur=0,stop=false;
+const go=i=>{cur=(i+SL.length)%SL.length;sl.scrollTo({left:cur*sl.clientWidth})};
+const mark=()=>{cur=Math.round(sl.scrollLeft/sl.clientWidth);db.forEach((b,i)=>b.setAttribute("aria-current",i===cur))};
+sl.addEventListener("scroll",mark,{passive:true});mark();
+db.forEach((b,i)=>b.onclick=()=>go(i));$("sp").onclick=()=>go(cur-1);$("sn").onclick=()=>go(cur+1);
+const hero=$("ust");for(const [e,v] of [["mouseenter",true],["mouseleave",false],["focusin",true],["focusout",false]])hero.addEventListener(e,()=>stop=v);
+hero.addEventListener("touchstart",()=>stop=true,{passive:true});hero.addEventListener("touchend",()=>setTimeout(()=>stop=false,4000),{passive:true});
+hero.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")go(cur-1);if(e.key==="ArrowRight")go(cur+1)});
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(()=>{if(!stop&&!document.hidden)go(cur+1)},5000);
+sl.addEventListener("click",e=>{const a=e.target.closest("[data-u]");if(a){$("urun").value=a.dataset.u;calc()}});
+addEventListener("resize",()=>sl.scrollTo({left:cur*sl.clientWidth,behavior:"auto"}));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
