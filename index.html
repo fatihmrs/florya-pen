@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Florya Pen</title>
+<link rel="icon" type="image/png" href="img/ikon.png">
+<link rel="apple-touch-icon" href="img/ikon-telefon.png">
 <meta name="claude:search" content="Florya Pen PVC, alüminyum doğrama, sineklik ve cam balkon firmasının tanıtım sitesi. Ziyaretçi ürünleri görür, en ve boy girip tahmini fiyat hesaplar ve teklif isteğini WhatsApp mesajı olarak hazırlar. Lacivert-beyaz, çizimli vitrinli tek sayfalık esnaf sitesi.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -11,7 +13,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1620);--ink:light-dark(#0f1d2b,#e8eef4);--soft:light-dark(#eef4f9,#13222f);--line:light-dark(#d6e0ea,#24384a);--navy:#0f3b63;--sky:#2b86c5;--acc:#ff6b1a;--wa:#1faa59;--mut:light-dark(#4d6072,#9fb2c4)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0 0 .4em}
@@ -22,7 +24,8 @@ a{color:inherit}
 .note{background:var(--acc);color:#fff;text-align:center;font-size:14px;padding:6px 16px}
 header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
 header .in{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
-.logo{font:800 26px "Barlow Condensed",sans-serif;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo{font:800 28px "Barlow Condensed",sans-serif;text-decoration:none;display:flex;gap:12px;align-items:center}
+.logo img,.flogo{display:block;border-radius:50%}
 nav{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
 nav a{text-decoration:none;opacity:.9;padding:8px 0}nav a:hover{opacity:1;text-decoration:underline}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;border:0;font:600 17px Barlow,sans-serif;text-decoration:none;cursor:pointer}
@@ -93,7 +96,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
 </head>
 <body>
 <header><div class="in">
-  <a class="logo" href="#ust"><svg width="30" height="30" viewBox="0 0 30 30"><rect x="2" y="2" width="26" height="26" rx="3" fill="none" stroke="#fff" stroke-width="3"/><path d="M15 2v26M2 15h26" stroke="#ff6b1a" stroke-width="3"/></svg>Florya Pen</a>
+  <a class="logo" href="#ust"><img src="img/logo-kucuk.png" width="60" height="60" alt="">Florya Pen</a>
   <nav><a href="#urunler">Ürünler</a><a href="#fiyat">Fiyat hesapla</a><a href="#isler">İşlerimiz</a><a href="#sss">Sorular</a><a href="#iletisim">İletişim</a></nav>
 </div></header>
 
@@ -176,7 +179,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between}
 </div></section>
 
 <footer class="band"><div class="in">
-  <div><b>Florya Pen</b><br>PVC · Alüminyum · Sineklik · Cam balkon</div>
+  <div><img class="flogo" src="img/logo.png" width="130" height="130" alt="" loading="lazy" style="margin-bottom:12px"><b>Florya Pen</b><br>PVC · Alüminyum · Sineklik · Cam balkon</div>
   <div>KVKK aydınlatma metni · Çerez politikası</div>
   <div>© 2026 Florya Pen · 0534 583 86 47</div>
 </div></footer>
