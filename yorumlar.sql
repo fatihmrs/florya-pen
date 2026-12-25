@@ -11,3 +11,9 @@ CREATE TABLE IF NOT EXISTS yorumlar (
   tarih TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now'))
 );
 CREATE INDEX IF NOT EXISTS yorum_durum ON yorumlar (durum, id);
+
+-- Yeni yorum bildirimi alacak telefonlar (tarayıcının verdiği bildirim adresi).
+CREATE TABLE IF NOT EXISTS bildirim_telefon (
+  adres TEXT PRIMARY KEY,
+  tarih TEXT NOT NULL DEFAULT (strftime('%Y-%m-%dT%H:%M:%SZ','now'))
+);

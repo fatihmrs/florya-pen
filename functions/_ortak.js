@@ -17,3 +17,7 @@ export async function govde(request) {
   if (ham.length > 6000) return null;
   try { const v = JSON.parse(ham); return v && typeof v === "object" && !Array.isArray(v) ? v : null; } catch { return null; }
 }
+export const yetkili = async (request, env) => {
+  const a = (request.headers.get("Authorization") || "").replace(/^Bearer /, "");
+  return !!env.YONETIM_ANAHTARI && (await ozet(a)) === (await ozet(env.YONETIM_ANAHTARI));
+};

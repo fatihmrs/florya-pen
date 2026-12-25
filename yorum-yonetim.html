@@ -6,6 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yorum yönetimi | Florya Pen</title>
 <link rel="icon" type="image/png" href="img/ikon.png">
+<link rel="apple-touch-icon" href="img/ikon-telefon.png">
+<link rel="manifest" href="yonetim.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Florya Yorum">
 <link rel="stylesheet" href="site.css">
 <script src="yorum-yonetim.js" defer></script>
 </head>
@@ -19,6 +22,7 @@
   <button class="btn or">Giriş yap</button>
 </form>
 <div id="panel" hidden>
+  <div class="yorum"><b>Telefon bildirimi</b><p id="bildirimMetin" role="status"></p><div class="dug"><button class="btn or" id="bildirimAc" type="button" hidden>Bildirimleri aç</button><button class="btn gh" id="bildirimDene" type="button" hidden>Deneme bildirimi gönder</button><button class="btn gh" id="bildirimKapat" type="button" hidden>Bildirimleri kapat</button></div></div>
   <p>Telefon numarasından gerçek müşteri olduğunu kontrol edip yayınlayın. Olumsuz yorumu yalnız olumsuz diye silmeyin; sahte, hakaret içeren veya kişisel bilgi paylaşan yorumları silin. Telefon numarası yayınlayınca silinir.</p>
   <h2>Onay bekleyen (<span id="bekleyenSay"></span>)</h2><div id="bekleyen" class="yorumlar"></div>
   <h2>Yayında (<span id="yayindaSay"></span>)</h2><div id="yayinda" class="yorumlar"></div>

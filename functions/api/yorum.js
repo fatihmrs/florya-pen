@@ -1,4 +1,5 @@
 import { cevap, ozet, govde } from "../_ortak.js";
+import { bildirimGonder } from "../_bildirim.js";
 const ISLER = ["PVC pencere / kapı", "Cam balkon", "Sineklik", "Alüminyum doğrama", "Diğer"];
 const temiz = (v, satir) => typeof v !== "string" ? "" :
   v.replace(satir ? /[\u0000-\u0009\u000b-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g : /[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069]/g, " ").trim();
@@ -12,7 +13,7 @@ export async function onRequestGet({ env, request }) {
   return cevap({ yorumlar: liste.results.slice(0, 10), devam: liste.results.length > 10, ...toplam.results[0] });
 }
 
-export async function onRequestPost({ env, request }) {
+export async function onRequestPost({ env, request, waitUntil }) {
   const v = await govde(request);
   if (!v) return cevap({ hata: "Yorum gönderilemedi. Sayfayı yenileyip tekrar deneyin." }, 400);
   if (v.site) return cevap({ tamam: true }); // gizli tuzak alan: yalnız robotlar doldurur
@@ -32,5 +33,6 @@ export async function onRequestPost({ env, request }) {
   if (s.kisi >= 3 || s.bekleyen >= 300) return cevap({ hata: "Şu an yeni yorum alınamıyor. Lütfen yarın tekrar deneyin." }, 429);
   await env.DB.prepare("INSERT INTO yorumlar (ad, is_turu, puan, metin, telefon, ip_izi) VALUES (?,?,?,?,?,?)")
     .bind(ad, v.is_turu, puan, metin, "0" + telefon, izi).run();
+  waitUntil(bildirimGonder(env).catch(h => console.log("bildirim hatası", h.message)));
   return cevap({ tamam: true }, 201);
 }

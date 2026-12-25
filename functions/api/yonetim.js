@@ -1,8 +1,4 @@
-import { cevap, ozet, govde } from "../_ortak.js";
-const yetkili = async (request, env) => {
-  const a = (request.headers.get("Authorization") || "").replace(/^Bearer /, "");
-  return !!env.YONETIM_ANAHTARI && (await ozet(a)) === (await ozet(env.YONETIM_ANAHTARI));
-};
+import { cevap, govde, yetkili } from "../_ortak.js";
 export async function onRequestGet({ env, request }) {
   if (!await yetkili(request, env)) return cevap({ hata: "Anahtar yanlış." }, 401);
   const { results } = await env.DB.prepare("SELECT id, ad, is_turu, puan, metin, telefon, durum, tarih FROM yorumlar ORDER BY durum='bekliyor' DESC, id DESC LIMIT 400").all();
