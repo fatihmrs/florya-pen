@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yorum yönetimi | Florya Pen</title>
+<link rel="icon" type="image/png" href="img/ikon.png">
+<link rel="stylesheet" href="site.css">
+<script src="yorum-yonetim.js" defer></script>
+</head>
+<body>
+<header><div class="in"><a class="logo" href="./"><img src="img/logo-kucuk.png" width="60" height="60" alt="">Florya Pen</a></div></header>
+<main class="band"><div class="in metin">
+<h1>Yorum yönetimi</h1>
+<p id="durum" class="yorumSonuc kotu" role="status"></p>
+<form id="giris" class="yf">
+  <label class="f">Yönetim anahtarı<input id="anahtar" type="password" autocomplete="current-password" required></label>
+  <button class="btn or">Giriş yap</button>
+</form>
+<div id="panel" hidden>
+  <p>Telefon numarasından gerçek müşteri olduğunu kontrol edip yayınlayın. Olumsuz yorumu yalnız olumsuz diye silmeyin; sahte, hakaret içeren veya kişisel bilgi paylaşan yorumları silin. Telefon numarası yayınlayınca silinir.</p>
+  <h2>Onay bekleyen (<span id="bekleyenSay"></span>)</h2><div id="bekleyen" class="yorumlar"></div>
+  <h2>Yayında (<span id="yayindaSay"></span>)</h2><div id="yayinda" class="yorumlar"></div>
+  <p><button class="btn gh" id="cikis" type="button">Çıkış yap</button></p>
+</div>
+</div></main>
+</body>
+</html>

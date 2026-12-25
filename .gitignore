@@ -7,3 +7,6 @@ bilgi.md
 !.dev.vars.example
 .env*
 !.env.example
+
+.yayin
+.claude

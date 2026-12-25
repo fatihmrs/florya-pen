@@ -1,11 +1,8 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "florya-pen",
   "compatibility_date": "2026-12-17",
-  "observability": {
-    "enabled": true
-  },
-  "assets": {
-    "directory": "."
-  }
+  "pages_build_output_dir": ".yayin",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "florya-pen-yorumlar", "database_id": "19121806-2514-4fbc-a4f4-6135bedcba5c" }
+  ]
 }

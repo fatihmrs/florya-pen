@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; frame-src https://maps.google.com https://www.google.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; frame-src https://maps.google.com https://www.google.com; manifest-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kahramanmaraş PVC pencere, cam balkon, sineklik | Florya Pen</title>
@@ -20,11 +20,12 @@
 <link rel="apple-touch-icon" href="img/ikon-telefon.png">
 <link rel="stylesheet" href="site.css">
 <script src="site.js" defer></script>
+<script src="yorum.js" defer></script>
 </head>
 <body>
 <header><div class="in">
   <a class="logo" href="#ust"><img src="img/logo-kucuk.png" width="60" height="60" alt="">Florya Pen</a>
-  <nav><a href="#urunler">Ürünler</a><a href="#fiyat">Fiyat hesapla</a><a href="#isler">İşlerimiz</a><a href="#sss">Sorular</a><a href="#iletisim">İletişim</a></nav>
+  <nav><a href="#urunler">Ürünler</a><a href="#fiyat">Fiyat hesapla</a><a href="#isler">İşlerimiz</a><a href="#yorumlar">Yorumlar</a><a href="#sss">Sorular</a><a href="#iletisim">İletişim</a></nav>
 </div></header>
 
 <section class="hero" id="ust" aria-roledescription="carousel" aria-label="Kampanyalar">
@@ -91,6 +92,31 @@
   <div id="sss">
     <h2>Sık sorulanlar</h2>
     <div id="faq"></div>
+  </div>
+</div></section>
+
+<section class="band" id="yorumlar"><div class="in two">
+  <div>
+    <h2>Müşteri yorumları</h2>
+    <p id="yorumOzet" role="status">Yorumlar yükleniyor…</p>
+    <div class="yorumlar" id="yorumListe"></div>
+    <button class="btn gh" id="yorumDahasi" type="button" hidden>Daha fazla yorum göster</button>
+  </div>
+  <div>
+    <h2>Yorum yazın</h2>
+    <p>Size iş yaptıysak deneyiminizi anlatın. Olumlu ya da olumsuz, gerçek müşteri yorumlarını yayımlıyoruz.</p>
+    <form id="yf" class="yf">
+      <label>Adınız (sitede görünür)<input name="ad" type="text" minlength="2" maxlength="40" autocomplete="name" required placeholder="Örn. Ayşe K."></label>
+      <label>Cep telefonu (yayımlanmaz)<input name="telefon" type="tel" maxlength="20" autocomplete="tel" required placeholder="05xx xxx xx xx"></label>
+      <label>Yaptırdığınız iş<select name="is_turu" required><option value="">Seçin</option><option>PVC pencere / kapı</option><option>Cam balkon</option><option>Sineklik</option><option>Alüminyum doğrama</option><option>Diğer</option></select></label>
+      <label>Puanınız<select name="puan" required><option value="">Seçin</option><option value="5">5 - Çok iyi</option><option value="4">4 - İyi</option><option value="3">3 - Orta</option><option value="2">2 - Kötü</option><option value="1">1 - Çok kötü</option></select></label>
+      <label class="f">Yorumunuz<textarea name="metin" minlength="10" maxlength="1000" required></textarea></label>
+      <div class="tuzak" aria-hidden="true"><input name="site" type="text" tabindex="-1" autocomplete="off" aria-label="Boş bırakın"></div>
+      <label class="f onay"><input name="onay" type="checkbox" required><span>Adımın ve yorumumun sitede yayımlanmasını kabul ediyorum. <a href="gizlilik.html">KVKK aydınlatma metni</a></span></label>
+      <button class="btn or" id="yorumGonder">Yorumu gönder</button>
+      <p class="yorumSonuc" id="yorumSonuc" role="status"></p>
+    </form>
+    <p class="kucuk">Google hesabınız varsa <a href="https://g.page/r/CctYzF3Li9QhEBM/review" target="_blank" rel="noopener">Google'da da yorum yazabilirsiniz</a>.</p>
   </div>
 </div></section>
 
